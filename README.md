@@ -66,9 +66,9 @@ All routes start with /api. Every route except registration and login requires a
 
 | Method | Route | Description |
 |--------|-------|-------------|
-| GET | /api/jobs | List available jobs |
-| GET | /api/jobs/{job} | View job details |
-| GET | /api/companies/{company} | View a company profile |
+| GET | /api/v1/jobs | List available jobs |
+| GET | /api/v1/jobs/{job} | View job details |
+| GET | /api/v1/guest/companies | View all companies |
 
 ### Candidate
 
